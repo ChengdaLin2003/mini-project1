@@ -1,0 +1,205 @@
+
+** Conflict (shift/reduce) in state 66.
+** Tokens involved: STAR SLASH PLUS OR NEQ MOD MINUS LT LE GT GE EQ AND
+** The following explanations concentrate on token STAR.
+** This state is reached from prog after reading:
+
+LET REC VAR EQ expr IN expr
+
+** The derivations that appear below have the following common factor:
+** (The question mark symbol (?) represents the spot where the derivations begin to differ.)
+
+prog 
+expr EOF 
+(?)
+
+** In state 66, looking ahead at STAR, shifting is permitted
+** because of the following sub-derivation:
+
+noninfix 
+LET REC VAR EQ expr IN expr 
+                       expr . STAR expr 
+
+** In state 66, looking ahead at STAR, reducing production
+** noninfix -> LET REC VAR EQ expr IN expr
+** is permitted because of the following sub-derivation:
+
+expr STAR expr // lookahead token appears
+noninfix // lookahead token is inherited
+LET REC VAR EQ expr IN expr . 
+
+** Conflict (shift/reduce) in state 63.
+** Tokens involved: STAR SLASH PLUS OR NEQ MOD MINUS LT LE GT GE EQ AND
+** The following explanations concentrate on token STAR.
+** This state is reached from prog after reading:
+
+LET REC VAR EQ FUN VAR ARROW expr IN expr
+
+** The derivations that appear below have the following common factor:
+** (The question mark symbol (?) represents the spot where the derivations begin to differ.)
+
+prog 
+expr EOF 
+(?)
+
+** In state 63, looking ahead at STAR, shifting is permitted
+** because of the following sub-derivation:
+
+noninfix 
+LET REC VAR EQ FUN VAR ARROW expr IN expr 
+                                     expr . STAR expr 
+
+** In state 63, looking ahead at STAR, reducing production
+** noninfix -> LET REC VAR EQ FUN VAR ARROW expr IN expr
+** is permitted because of the following sub-derivation:
+
+expr STAR expr // lookahead token appears
+noninfix // lookahead token is inherited
+LET REC VAR EQ FUN VAR ARROW expr IN expr . 
+
+** Conflict (shift/reduce) in state 61.
+** Tokens involved: STAR SLASH PLUS OR NEQ MOD MINUS LT LE IN GT GE EQ AND
+** The following explanations concentrate on token STAR.
+** This state is reached from prog after reading:
+
+LET REC VAR EQ FUN VAR ARROW expr
+
+** The derivations that appear below have the following common factor:
+** (The question mark symbol (?) represents the spot where the derivations begin to differ.)
+
+prog 
+expr EOF 
+noninfix 
+(?)
+
+** In state 61, looking ahead at STAR, shifting is permitted
+** because of the following sub-derivation:
+
+LET REC VAR EQ FUN VAR ARROW expr IN expr 
+                             expr . STAR expr 
+
+** In state 61, looking ahead at STAR, reducing production
+** noninfix -> FUN VAR ARROW expr
+** is permitted because of the following sub-derivation:
+
+LET REC VAR EQ expr IN expr 
+               expr STAR expr // lookahead token appears
+               noninfix // lookahead token is inherited
+               FUN VAR ARROW expr . 
+
+** Conflict (shift/reduce) in state 54.
+** Tokens involved: STAR SLASH PLUS OR NEQ MOD MINUS LT LE GT GE EQ AND
+** The following explanations concentrate on token STAR.
+** This state is reached from prog after reading:
+
+LET VAR EQ expr IN expr
+
+** The derivations that appear below have the following common factor:
+** (The question mark symbol (?) represents the spot where the derivations begin to differ.)
+
+prog 
+expr EOF 
+(?)
+
+** In state 54, looking ahead at STAR, shifting is permitted
+** because of the following sub-derivation:
+
+noninfix 
+LET VAR EQ expr IN expr 
+                   expr . STAR expr 
+
+** In state 54, looking ahead at STAR, reducing production
+** noninfix -> LET VAR EQ expr IN expr
+** is permitted because of the following sub-derivation:
+
+expr STAR expr // lookahead token appears
+noninfix // lookahead token is inherited
+LET VAR EQ expr IN expr . 
+
+** Conflict (shift/reduce) in state 51.
+** Tokens involved: STAR SLASH PLUS OR NEQ MOD MINUS LT LE GT GE EQ AND
+** The following explanations concentrate on token STAR.
+** This state is reached from prog after reading:
+
+IF expr THEN expr ELSE expr
+
+** The derivations that appear below have the following common factor:
+** (The question mark symbol (?) represents the spot where the derivations begin to differ.)
+
+prog 
+expr EOF 
+(?)
+
+** In state 51, looking ahead at STAR, shifting is permitted
+** because of the following sub-derivation:
+
+noninfix 
+IF expr THEN expr ELSE expr 
+                       expr . STAR expr 
+
+** In state 51, looking ahead at STAR, reducing production
+** noninfix -> IF expr THEN expr ELSE expr
+** is permitted because of the following sub-derivation:
+
+expr STAR expr // lookahead token appears
+noninfix // lookahead token is inherited
+IF expr THEN expr ELSE expr . 
+
+** Conflict (reduce/reduce) in state 20.
+** Tokens involved: THEN STAR SLASH RPAREN PLUS OR NEQ MOD MINUS LT LE IN GT GE EQ EOF ELSE AND
+** The following explanations concentrate on token STAR.
+** This state is reached from prog after reading:
+
+atom
+
+** The derivations that appear below have the following common factor:
+** (The question mark symbol (?) represents the spot where the derivations begin to differ.)
+
+prog 
+expr EOF 
+expr STAR expr // lookahead token appears
+noninfix // lookahead token is inherited
+(?)
+
+** In state 20, looking ahead at STAR, reducing production
+** app_expr -> atom
+** is permitted because of the following sub-derivation:
+
+app_expr // lookahead token is inherited
+atom . 
+
+** In state 20, looking ahead at STAR, reducing production
+** primary -> atom
+** is permitted because of the following sub-derivation:
+
+primary // lookahead token is inherited
+atom . 
+
+** Conflict (shift/reduce) in state 17.
+** Tokens involved: STAR SLASH PLUS OR NEQ MOD MINUS LT LE GT GE EQ AND
+** The following explanations concentrate on token STAR.
+** This state is reached from prog after reading:
+
+FUN VAR ARROW expr
+
+** The derivations that appear below have the following common factor:
+** (The question mark symbol (?) represents the spot where the derivations begin to differ.)
+
+prog 
+expr EOF 
+(?)
+
+** In state 17, looking ahead at STAR, shifting is permitted
+** because of the following sub-derivation:
+
+noninfix 
+FUN VAR ARROW expr 
+              expr . STAR expr 
+
+** In state 17, looking ahead at STAR, reducing production
+** noninfix -> FUN VAR ARROW expr
+** is permitted because of the following sub-derivation:
+
+expr STAR expr // lookahead token appears
+noninfix // lookahead token is inherited
+FUN VAR ARROW expr . 

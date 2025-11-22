@@ -1,0 +1,36 @@
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:0:testing parse:0:basic arithmetic expr.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:0:testing parse:0:basic arithmetic expr is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:0:testing parse:0:basic arithmetic expr.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:0:testing parse:2:and left assoc.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:0:testing parse:2:and left assoc is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:0:testing parse:2:and left assoc.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:0:testing parse:4:comparisons bind tighter than and/or.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:0:testing parse:4:comparisons bind tighter than and/or is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:0:testing parse:4:comparisons bind tighter than and/or.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:0:testing parse:6:parens override precedence.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:0:testing parse:6:parens override precedence is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:0:testing parse:6:parens override precedence.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:0:testing parse:8:negative literal + mul/add.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:0:testing parse:8:negative literal + mul/add is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:0:testing parse:8:negative literal + mul/add.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:1:testing subst:0:single variable.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:1:testing subst:0:single variable is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:1:testing subst:0:single variable.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:3:interp tests:0:variable.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:3:interp tests:0:variable is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:3:interp tests:0:variable.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:4:recursion tests:1:fib 6 = 8.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:4:recursion tests:1:fib 6 = 8 is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:4:recursion tests:1:fib 6 = 8.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:4:recursion tests:3:rec on non-function is no-op.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:4:recursion tests:3:rec on non-function is no-op is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:4:recursion tests:3:rec on non-function is no-op.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:5:desugar tests:0:and short-circuit.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:5:desugar tests:0:and short-circuit is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:5:desugar tests:0:and short-circuit.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:5:desugar tests:2:lte via lt/eq.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:5:desugar tests:2:lte via lt/eq is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:5:desugar tests:2:lte via lt/eq.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Start test interp1 test suite:5:desugar tests:4:neq via if.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: Test interp1 test suite:5:desugar tests:4:neq via if is successful.
+2025-11-11T02:18:57+00:00 Chengda-LinMacBook-Pro.local#01 I: End test interp1 test suite:5:desugar tests:4:neq via if.
